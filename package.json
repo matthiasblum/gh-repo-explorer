@@ -1,0 +1,32 @@
+{
+  "name": "github-repos",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "dev:test": "next dev -p 3010",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "cypress": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "start-server-and-test dev:test http://localhost:3010 cypress:run"
+  },
+  "dependencies": {
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "cypress": "^15.16.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "start-server-and-test": "^3.0.5",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

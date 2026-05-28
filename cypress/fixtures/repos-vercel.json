@@ -1,0 +1,15 @@
+[
+  {
+    "id": 101,
+    "name": "next.js",
+    "full_name": "vercel/next.js",
+    "html_url": "https://github.com/vercel/next.js",
+    "description": "The React Framework.",
+    "language": "TypeScript",
+    "stargazers_count": 120000,
+    "forks_count": 26000,
+    "updated_at": "2026-05-20T10:00:00Z",
+    "pushed_at": "2026-05-19T23:30:00Z",
+    "archived": false
+  }
+]

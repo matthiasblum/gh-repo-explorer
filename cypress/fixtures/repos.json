@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "name": "alpha-engine",
+    "full_name": "HDRUK/alpha-engine",
+    "html_url": "https://github.com/HDRUK/alpha-engine",
+    "description": "A high-performance engine for alpha workloads.",
+    "language": "Rust",
+    "stargazers_count": 12345,
+    "forks_count": 678,
+    "updated_at": "2026-05-01T12:00:00Z",
+    "pushed_at": "2026-04-28T09:15:00Z",
+    "archived": false
+  },
+  {
+    "id": 2,
+    "name": "beta-tools",
+    "full_name": "HDRUK/beta-tools",
+    "html_url": "https://github.com/HDRUK/beta-tools",
+    "description": null,
+    "language": "Go",
+    "stargazers_count": 42,
+    "forks_count": 3,
+    "updated_at": "2026-04-15T08:30:00Z",
+    "pushed_at": "2026-04-10T17:00:00Z",
+    "archived": false
+  },
+  {
+    "id": 3,
+    "name": "gamma-docs",
+    "full_name": "HDRUK/gamma-docs",
+    "html_url": "https://github.com/HDRUK/gamma-docs",
+    "description": "Documentation site for the gamma project.",
+    "language": null,
+    "stargazers_count": 9,
+    "forks_count": 1,
+    "updated_at": "2025-12-20T18:45:00Z",
+    "pushed_at": null,
+    "archived": true
+  }
+]
